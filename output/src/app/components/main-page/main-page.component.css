@@ -1,0 +1,112 @@
+:host {
+    position: absolute;
+    top: 16%;
+    left: 6%;
+    height: 100%;
+    /* width: 100%; */
+    background-color:#fff;
+}
+
+label {
+    margin-bottom: 8px;
+}
+
+input {
+    width: 280px;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 1px;
+    margin-bottom: 20px;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    margin: 5px 10px;
+    background-color: #eee;
+}
+
+.mandaotry {
+    color: red;
+}
+
+.main-form {
+    background-color: #fff;
+    padding: 5px 10px;
+    margin: 5px 10px;
+}
+
+.main-form__form {
+    background-color: #95f2f2;
+    padding: 10px 20px;
+}
+
+.main-form__header {
+    display: flex;
+    justify-content: flex-start;
+    margin: 15px 10px;
+}
+
+.main-form__form-form {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.main-form__item {
+    margin: 0 50px;
+}
+
+.main-form__role {
+    display: flex;
+    flex-direction: column;
+    margin-left: 0px;
+}
+
+.main-form__access-type {
+   display: flex;
+   flex-direction: column;
+}
+
+.main-form__case-category {
+    display: flex;
+    flex-direction: column;
+ }
+
+ .main-form__case-sub-category {
+    display: flex;
+    flex-direction: column;
+    margin-left: 0px;
+ }
+
+ .main-form__buttons {
+    position: relative;
+    bottom: -50px;
+    left: 600px;
+ }
+
+ .main-form__buttons > button {
+     margin-right: 5px;
+     background-color: transparent;
+     border: none;
+     font-size: 14px;
+     padding: 3px 9px;
+ }
+
+ .clear {
+     color: blue;
+ }
+
+ .main-form__buttons .submit {
+     color: #fff;
+     background-color: blue;
+ }
+
+
+.path {
+   flex: 0 0 10%;
+}
+
+.main-form {
+   flex: 0 0 90%;
+}

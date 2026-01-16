@@ -1,0 +1,15 @@
+.side-bar {
+    width: 5%;
+}
+
+.side-bar__navigation-ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    align-content: center;
+    list-style: none;
+    background-color: #3131c6;
+    color: #fff;
+    min-height: 100vh;
+}
